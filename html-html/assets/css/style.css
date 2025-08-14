@@ -1,0 +1,50 @@
+#imagem{
+      width: 300px;
+      height: 300px;
+      border: 2px solid black;
+    border-radius: 200%;
+}
+.paragrafo{
+    font-size: 20px;
+    font-weight: 100;
+}
+.item{
+color: rgb(0, 0, 0);
+    font-weight: 600;
+    font-size: 20px;
+}
+.habildade{
+     list-style-type: square;
+    font-size: 25px;
+    font-weight: 300;
+}
+nav{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+nav ul li{
+    display: inline;
+    margin-right: 20px;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+}
+header{
+    background-color:rgb(255, 251, 206);
+    text-align: center;
+}
+nav ul li a:hover{
+    color: blue;
+}
+img:hover{
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
