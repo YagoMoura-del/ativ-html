@@ -1,59 +1,120 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="assets/css/style.css">
-    <title>Meu Portifolio</title>
-</head>
-<body>
-   <header>
-   <nav>
-    <ul>
-        <li><a href="#">Sobre Mim</a></li>
-        <li><a href="#">Habilidades</a></li>
-        <li><a href="#">Projetos</a></li>
-        <li><a href="#">Contato</a></li>
-        <li><a href="#">Redes Sociais</a></li>
-    </ul>
-   </nav>
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-   <h1>Meu Portifolio</h1>
-
-    <img src="assets/img/20250807_101906~2.jpg" alt="Meu-Portifilio" id="imagem">
-
-    </header>
-
-    <p class="paragrafo">Olá o meu nome é <strong>Yago Moura de Andrade</strong>, eu tenho <strong>16 anos</strong>
-        e atualmente estou cursando <strong>Desenvolvimento de Sistemas</strong>
-        no <strong>SENAI de Valinhos</strong>. 
-    </p>
-
-     <h2 class="habilidade"></h2>
-     <p class="habilidade">Eu sou um cara muito observador, eu tambem sou um bom ouvinte, e gosto muito de dialogar com as pessoas ao meu redor </p>
-
-    <h2 class="habilidades">Lista de Habilidades</h2>
-    <ul class="lista de Habilidades"></ul>
-     <li class="item">Sou Observador</li>
-     <li class="item">Sou Paciente</li>
-     <li class="item">Sou um Bom Ouvinte</li>
-     <li class="item">E sou Muito Agil</li>
-
-
-    <a href="https://www.instagram.com/">Clique Aqui</a>
-
-<form action=""> 
-
-    <h2>Contato:</h2>
-    <input type="text" name="username" placeholder="Coloque o seu nome aqui" required><br>
-    <input type="email" name="email"placeholder="Coloque o seu email aqui" required><br>
-    <textarea name="comments" rows="4" cols="50" placeholder="Escreva seus comentários aqui..."></textarea><br>
-    <input type="submit" value="Enviar"><br>
-    
-    </form>
-
-     <footer>
-        <p>Desnvolvido por Yago Moura de Andrade</p>
-     </footer>
-</body>
-</html>
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #dadbdd;
+    color: #1a1a1a;
+    line-height: 1.6;
+}
+header {
+    background-color: #000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    padding: 15px 0;
+}
+nav ul li {
+    margin: 0 20px;
+}
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+nav ul li a:hover {
+    color: #4dc2f5;
+}
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+.secao-padrao {
+    background-color: #fff;
+    padding: 40px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+.perfil {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #1a1a1a;
+    color: #fff;
+    border-radius: 8px;
+}
+.foto-perfil {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 5px solid #4dc2f5; 
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+.foto-perfil:hover {
+    transform: scale(1.05);
+}
+.titulo-principal {
+    font-size: 2.5rem;
+    color: #4dc2f5; 
+    margin-top: 20px;
+}
+.paragrafo-intro {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+.redes-sociais a {
+    color: #4dc2f5;
+    text-decoration: none;
+    font-weight: 500;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+.redes-sociais a:hover {
+    text-decoration: underline;
+    color: #fff;
+}
+.lista-habilidades {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 20px;
+}
+.lista-habilidades li {
+    background-color: #e6f7ff;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: 400;
+    transition: background-color 0.3s ease;
+}
+.lista-habilidades li:hover {
+    background-color: #cceeff;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    color: #777;
+    border-top: 1px solid #ddd;
+}
